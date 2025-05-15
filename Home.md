@@ -132,12 +132,12 @@ sumOfNum(2, 3)
 
 ### 6.1. Operations
 .length: The length of the string  
-.slice(): Returns a section of a string. It takes two numeric arguments.
-.split(): Split a string into substring using the specified separator and return them as an array
-.trim: Removes whitespace in the beginning and end of a string
-.parseInt(): Converts a string to a integer.  
-.toString(): Converts a number to sting
-.indexOf(): Returns the position of the first occurance of a substring. The first argument is the substring and the second argument is the position where to start (this is optional)
+.slice(): Returns a section of a string. It takes two numeric arguments.  
+.split(): Split a string into substring using the specified separator and return them as an array  
+.trim: Removes whitespace in the beginning and end of a string  
+.parseInt(): Converts a string to a integer.   
+.toString(): Converts a number to sting  
+.indexOf(): Returns the position of the first occurance of a substring. The first argument is the substring and the second argument is the position where to start (this is optional)  
 
 To access a specific character in a string:
 ```
@@ -145,7 +145,52 @@ let str = "Hello"
 str[0] // Output would be "H" 
 ```
 
-To cancatenate a string:
+To concatenate a string:
 ```
 let newStr = str + " World"  // Output would be "Hello World"
+```
+
+## 7. Objects
+An object is a collection of properties.
+A property can be defined in key value. Key will be always a string and value can be any data type.
+
+```
+let book = {
+  title: "Colors are great"
+  authorFirstName: "Joe"
+  authorLastName: "Smith"
+  fullName: function(){
+    this.authorFirstName + this.authorLastName   // Where "this" represents the object
+  }
+}
+```
+To access the title:
+```
+book.title
+book.fullName()   //To executed the function
+```
+Another way to access is like an array:
+```
+book['title']
+```
+To update a property:
+```
+book.title = "This is the story of Bluey"
+book.category = "Children"  // This will create a new property
+```
+To delete a property:
+```
+delete book.category 
+```
+To check if a property exist in an object:
+```
+'category' in book    // This will return a boolean
+```
+
+To print all the properties(values) of an object:
+
+```
+for(let key in book){
+  console.log(person[key])
+}
 ```
