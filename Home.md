@@ -19,7 +19,7 @@ if(condition)
 }
 else{
 }
-### 3 Loop
+## 3 Loop
 ### 3.1. while
 let i= 0
 while(i<10)
@@ -35,7 +35,7 @@ do
 {
 }while();
 
-## 3.3 For
+### 3.3 For
 Use for loop when you know how many times you have to run the loop.
 
 for(let k=0, k<10; k++)
