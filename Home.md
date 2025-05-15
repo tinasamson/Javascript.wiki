@@ -5,7 +5,7 @@ Variables can hold values with any type of data.
 
 var: it is possible to redeclare variable. The scope is global or function level if it is declared inside the function.
 
-let: We cannot redeclare variable.  It is possible to reassign.
+let: We cannot redeclare variable. It is possible to reassign. The scope is function level or block level.
 
 const: it is used to declare a constant, you cannot reassign it.
 
