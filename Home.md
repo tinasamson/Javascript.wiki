@@ -251,3 +251,17 @@ To use it in another file:
 ```
 const Person = requiere('./filename.js')
 ```
+
+### 8.5. Inheritance
+one class can inherit/acquire the properties and method from another class.The main purpose of inheritance is to avoid duplicate code.  
+
+If parent class has a constructor, child class has to implement the same constructor. That is a rule of inheritance, Inside this constructor we have to call you parent class constructor as first step. If the parent and the child class have the same method, then it will always choose the child method.
+```
+const Person = requiere('./filename.js')
+class Employer extends Person
+{
+  constructor(firstName, lastName) {
+    super(firstName, lastName)  // call the parent class constructor
+  }
+}
+```
