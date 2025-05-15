@@ -14,51 +14,59 @@ typeof(variable): is used to see the data type.
 
 ## 2 Condition 
 ### 2.1. If else
+```
 if(condition)
 {
 }
 else{
 }
+```
+
 ## 3 Loop
 ### 3.1. while
+```
 let i= 0
 while(i<10)
 {
-I++
-console.log(" inside a loop")
+  i++
+  console.log(" inside a loop")
 }
+```
 
 ### 3.2 Do while
 The difference between do while and while is that in do while, one round of loop will run before it's condition. Put semi-colon after while() because when you write a double loop, you have to end your loop
-
+```
 do
 {
 }while();
+```
 
 ### 3.3 For
 Use for loop when you know how many times you have to run the loop.
-
+```
 for(let k=0, k<10; k++)
 {
-console.log(k)
+  console.log(k)
 }
-
+```
 
 ## 4. Arrays
 Arrays are a collection of elements
 
 To create a array of n elements. Here we are telling how much de length of that array should be and not initializing, so the n values are not defined.
-
+```
 Let exams = Array(n)
-
+```
 To create an object for this array
-
+```
 let exams = new Array(20, 50, 38)
 // This is equal and valid to this:
 let exams = [20, 50, 38]
-
+```
 To access the elements from this array
+```
 exams[0]   // would be 20
+```
 
 ### 4.1. Operations
 .length: To know how many elements the array has
