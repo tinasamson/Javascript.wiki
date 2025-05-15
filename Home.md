@@ -127,3 +127,25 @@ Another way to write this is:
 let sumOfNum = (c, d)=> c+d
 sumOfNum(2, 3)
 ```
+
+## 6. Strings
+
+### 6.1. Operations
+.length: The length of the string  
+.slice(): Returns a section of a string. It takes two numeric arguments.
+.split(): Split a string into substring using the specified separator and return them as an array
+.trim: Removes whitespace in the beginning and end of a string
+.parseInt(): Converts a string to a integer.  
+.toString(): Converts a number to sting
+.indexOf(): Returns the position of the first occurance of a substring. The first argument is the substring and the second argument is the position where to start (this is optional)
+
+To access a specific character in a string:
+```
+let str = "Hello"
+str[0] // Output would be "H" 
+```
+
+To cancatenate a string:
+```
+let newStr = str + " World"  // Output would be "Hello World"
+```
