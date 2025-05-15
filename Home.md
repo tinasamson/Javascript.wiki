@@ -164,7 +164,7 @@ let book = {
   }
 }
 ```
-To access the title:
+To access the title and fullName:
 ```
 book.title
 book.fullName()   //To executed the function
@@ -193,4 +193,61 @@ To print all the properties(values) of an object:
 for(let key in book){
   console.log(person[key])
 }
+```
+## 8. Class
+```
+class Person {
+  age = 25
+}
+
+let person = New Person()  // To create the object
+console.log(person.age) 
+```
+### 8.1. Getter method
+To follow best practices, you can use the get methods
+```
+class Person {
+  get age {
+    return 25
+  }
+}
+let person = New Person() 
+console.log(person.age)   //This is a property and not a method, that is why we don´t use brackets
+```
+
+### 8.2. Constructor
+A constructor is a method which executes when you create the object of the class.
+
+```
+class Person {
+  constructor(firstName, lastName) {
+    this.firstName = firstName     // the "this" keyword is used to create a property that you can use in the whole class
+    this.lastName = lastName    // This is an instance property
+  }
+}
+let person = New Person("Tim", "Smith")
+```
+### 8.3. Class methods
+```
+class Person {
+  ....
+  fullName(){
+   this.firstName + this.lastName
+  }
+}
+let person = New Person("Tim", "Smith")
+console.log(person.fullName())   // Here we have to use the brackets because it is not a property
+```
+
+### 8.4. Export class
+```
+module.exports = class person
+{
+  ....
+}
+```
+
+To use it in another file:
+```
+const Person = requiere('./filename.js')
 ```
