@@ -1,0 +1,115 @@
+# Welcome to the Javascript wiki!
+
+## 1.0 Variables
+Variables can hold values with any type of data. 
+
+var: it is possible to redeclare variable. The scope is global or function level if it is declared inside the function.
+
+let: We cannot redeclare variable.  It is possible to reassign.
+
+const: it is used to declare a constant, you cannot reassign it.
+
+### 1.1.0 Operations
+typeof(variable): is used to see the data type.
+
+## 1.2. Condition 
+### 1.2.1. If else
+if(condition)
+{
+}
+else{
+}
+### 1.3 Loop
+### 1.3.1. while
+let i= 0
+while(i<10)
+{
+I++
+console.log(" inside a loop")
+}
+
+### 1.3.2 Do while
+The difference between do while and while is that in do while, one round of loop will run before it's condition. Put semi-colon after while() because when you write a double loop, you have to end your loop
+
+do
+{
+}while();
+
+## 1.3.3 For
+Use for loop when you know how many times you have to run the loop.
+
+for(let k=0, k<10; k++)
+{
+console.log(k)
+}
+
+
+## 1.4. Arrays
+Arrays are a collection of elements
+
+To create a array of n elements. Here we are telling how much de length of that array should be and not initializing, so the n values are not defined.
+
+Let exams = Array(n)
+
+To create an object for this array
+
+let exams = new Array(20, 50, 38)
+// This is equal and valid to this:
+let exams = [20, 50, 38]
+
+To access the elements from this array
+exams[0]   // would be 20
+
+### 1.4.1. Operations
+.length: To know how many elements the array has
+.push(): Appends new elements to an array
+.pop(): Removes the last element from an array
+.unshift(): Inserts new elements at the start of an array 
+.indexOf(): returns the index of the first occurrence of a value in an array.
+.includes(): Determines whether an array includes a certain element, returns boolean.
+.slice(): returns a section of an array. It takes two numbers, a range from minimum to maximum, where the maximum is not included
+reverse(): to reverse an array.
+
+#### 1.4.1.1. Array Methods
+.reduce(): Calls the specified callback function for all the elements in an array. It takes two arguments. The first one is the function and the second is what value are you going to initialize the accumulator (sum). Buscar por internet Example:
+exams.reduce((sum, exam)=>sum+exam, 0)
+
+filter(): The filter method calls the predicate function one time for each element in the array. Returns the elements of an array that meet the predicate function.
+Example:
+It filters with this condition (even number)
+exams.filter(exam=>exam%2==0)
+
+ You use this when you have a condition 
+
+map(): it will modify each and every value of array to new value.
+Example:
+exams.map(exam=>exam*3)
+
+sort(): To sort an array of string.
+To sort numbers, we have to create a function inside the sort method, like this:
+
+example=[7, 3, 15, 2]
+    // Bubble sort algorithm 
+example.sort((a,b)=> a-b) 
+   // For descending number
+example.sort((a,b)=> b-a) 
+
+This a recursive function which will be applied to each and every method.
+
+## 1.5. Functions
+A block of code can be executed together by wrapping them in a module called function.
+
+function add(a, b){
+  return a+b
+}
+add(2, 3)
+
+Anonymous functions only can be assigned to variables. This functions don't have a name.
+
+let sumOfIntegers = function(c, d){
+  return c+d
+} 
+Another way to write this is:
+
+let sumOfNum = (c, d)=> c+d
+sumOfNum(2, 3)
